@@ -21,3 +21,7 @@ If you are working on any of these things while there is something essential tha
 
 - animated menus (within reason)
 - scalable UI?
+
+## SECURITY
+
+- 2FA (takes time to set up, is not critical)
