@@ -11,6 +11,7 @@ If you are working on any of these things while there is something essential tha
 - movement physics stuff for paddles (sliding etc)
 - shaders reacting to game state data (changing colours)
 - utilizing different shaders in powerups or surprises (feedback loop in the canvas, for example)
+- instant replay for scored goals
 - sound
 
 ### Powerups
