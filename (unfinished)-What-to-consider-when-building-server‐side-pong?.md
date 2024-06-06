@@ -19,4 +19,4 @@ Nice to have stuff:
 - IDEA: when someone scores a point, save last 10 seconds of gameplay for replay use?
 
 Other notes:
-- inmemorysqlite db for running games, then saving game info eventually to the postrsql db
+- inmemorysqlite db for running games, then saving game info eventually to the postrsql db (maybe, depends on the tech we use for server side game)
