@@ -1,6 +1,6 @@
 # Game Rules
-* Game length max 5 mins
-* Or 11 points to win
+* Game length **max 5 mins**
+* Or **11 points** to win
 * If it’s tied at 5 minutes, sudden death. Ball speeds up.
 * Who has more points in the end
 * Ball comes from the center, random angle, range 100 degrees for each side, can be refined later. Direction based on who lost the previous rally. First serve direction can be a coin flip
@@ -9,11 +9,11 @@
 
 # Gameplay Loop:
 ### Player Input Handling:
-1. **Discuss how player input (keyboard or mouse) will be captured and processed to control paddle movement **
+1. **Discuss how player input (keyboard or mouse) will be captured and processed to control paddle movement**
 * Keyboard only.
 * Event listener in client. Movement after keypress handled in client and new position is sent to server.
 
-2. **Determine how to handle simultaneous input from both players, especially in online multiplayer mode **
+2. **Determine how to handle simultaneous input from both players, especially in online multiplayer mode**
 
 ### Game State Management:
 1. **Define the structure of the game state, including paddle positions, ball position, scores, and game timer.**
