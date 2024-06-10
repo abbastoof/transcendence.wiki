@@ -1,5 +1,3 @@
-## SELECTED MODULES
-
 * Use a Framework as backend. (Major Module, **2 points**)
 * Use a front-end framework or toolkit. (Minor Module, **1 point**)
 * Use a database for the backend. (Minor module, **1 point**)
