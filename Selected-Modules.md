@@ -7,7 +7,7 @@
 * Live chat. (Major Module, **2 points**)
 * Use of advanced 3D techniques. (Major Module, **2 points**)
 * Implement Two-Factor Authentication (2FA) and JWT. (Major Module, **2 points**)
-* _OPTIONAL_ GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion (Minor Module, **1 point**)
+* _OPTIONAL:_ GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion (Minor Module, **1 point**)
 
 Total points: **16** (+ possibly the GDPR module which awards 1 more points)
 
