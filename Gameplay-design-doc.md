@@ -29,9 +29,9 @@
 * server would have two threads for each client, one for listening events from player, other for sending game state to the client
 * research how to detect lag from clients
 * **UDP or TCP?**
-> * with udp we can just send and hope for the best and send the next. If we do 30fps it doesn’t matter if couple packages are lost
-> * with tcp we would have to have a loop system where we attemp to send something, if it’s not successful, we update game state and attempt to send the new state
-> * with udp we have to implement our own lag detection, research more into it. Udp only for realtime stuff, tcp for database stuff
+* * with udp we can just send and hope for the best and send the next. If we do 30fps it doesn’t matter if couple packages are lost
+* * with tcp we would have to have a loop system where we attemp to send something, if it’s not successful, we update game state and attempt to send the new state
+* * with udp we have to implement our own lag detection, research more into it. Udp only for realtime stuff, tcp for database stuff
 * we can just update client when it receives packages, if package is lost, then it’s lost, boohoo.
 
 ### Collision Detection:
