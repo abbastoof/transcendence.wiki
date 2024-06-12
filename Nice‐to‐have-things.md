@@ -3,8 +3,9 @@ If you are working on any of these things while there is something essential tha
 
 ## USER HANDLING / PROFILES
 
-- Profile pictures (can have a field in the API but no need to implement until everything is working)
 - Randomly generated profile pictures (based on UUID and username)
+- Ranking system
+- User can select their preferred paddle color
 
 ## GAMEPLAY
 
