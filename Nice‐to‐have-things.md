@@ -10,6 +10,7 @@ If you are working on any of these things while there is something essential tha
 ## GAMEPLAY
 
 - movement physics stuff for paddles (sliding etc)
+- spin for the ball
 - shaders reacting to game state data (changing colours)
 - utilizing different shaders in powerups or surprises (feedback loop in the canvas, for example)
 - instant replay for scored goals
