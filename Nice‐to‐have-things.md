@@ -22,7 +22,7 @@ If you are working on any of these things while there is something essential tha
 ## FRONTEND
 
 - animated menus (within reason)
-- scalable UI?
+- scalable UI (if it does not mess up gameplay rendering window)
 
 ## SECURITY
 
