@@ -7,6 +7,12 @@ If you are working on any of these things while there is something essential tha
 - Ranking system
 - User can select their preferred paddle color
 
+## TOURNAMENTS / MATCHMAKING
+
+- Online tournament (not required by subject, way too much work for now, can be added as a new microservice later)
+- Ranking system
+- Displaying tournament bracket on screen during and after tournament
+
 ## GAMEPLAY
 
 - movement physics stuff for paddles (sliding etc)
