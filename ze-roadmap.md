@@ -41,7 +41,7 @@ Rough roadmap for the project, can be subjected to change depending on progress 
   - **Game Logic:**
     - Set up WebSocket communication for real-time updates.
     - Develop server-side game logic using Django.
-    - Integrate Three.js for game rendering and state synchronization.
+    - Integrate Three.js for game rendering and state synchronization using the existing 3d prototype.
   - **Game History Database:**
     - Plan architecture for game history and stats database.
     - Implement basic functionality for viewing match history.
