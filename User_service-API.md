@@ -12,7 +12,7 @@ The tools.sh and run_consumer.sh files are running inside the Docker container u
 The tools.sh file is used to run the init_database.sh file and run the API.
 The API runs inside a virtual environment. The virtual environment is created inside the Docker container using command python3.12 -m venv venv. The virtual environment is activated using command source venv/bin/activate inside the tools.sh file.
 
-The API runs on port 8000 and exposed to 8000.
+The API runs on port 8001 and exposed to 8001.
 
 
 # Tutorial to use the user-service
