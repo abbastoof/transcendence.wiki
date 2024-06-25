@@ -1,4 +1,4 @@
-# Auth_service
+# Auth-service
 
 This is a simple authentication service that uses JWT to authenticate users.
 
@@ -10,12 +10,12 @@ The requirements package is inside the requirements.txt file.
 The tools.sh file is used to run the init_database.sh file and run the API.
 The API runs inside a virtual environment. The virtual environment is created inside the Docker container using command python3.12 -m venv venv. The virtual environment is activated using command source venv/bin/activate inside the tools.sh file.
 
-The API runs on port 8000 and exposed to 8001.
+The API runs on port 8000 and exposed to 8000.
 
-# Tutorial to use the auth_service
+# Tutorial to use the auth-service
 
 After running the makefile, you can access the API using the following url:
- - `http://127.0.0.1:8000/auth/api/token/`
+ - `http://auth-service:8000/auth/api/token/`
 
 You should send a JSON object with the following fields:
 ```
