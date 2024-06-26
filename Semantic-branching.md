@@ -21,10 +21,6 @@ The branch name should be included in the Issue description, so you can copy the
   - **chore:** Updating grunt tasks, etc. (no production code change).
     - Example: `chore/007-update-dependencies`
 
-Certainly! Here's the section focused solely on creating a new branch:
-
----
-
 #### 2. Creating a New Branch:
 - From the GitHub issue view, click on "Create a branch for this issue" to create a branch directly tied to the issue. Use `develop` as the source branch.
 - Ensure that the branch name matches the specified format for the task.
@@ -55,7 +51,7 @@ Certainly! Here's the section focused solely on creating a new branch:
 #### 5. Review and Merge:
 - Collaborate with team members for code review.
 - Address feedback and make necessary changes.
-- After approval, merge your branch into `develop` using the repository's merge mechanism (e.g., GitHub PR merge button).
+- After approval, merge your branch into `develop` using the repository's merge mechanism (e.g., GitHub PR merge button)
 
 #### Additional Tips:
 - **Branch Management:** Delete feature branches after they are merged to keep the repository clean.
