@@ -12,9 +12,17 @@
 
 #### 2. Review of Phase 2 Progress
 - **User Management:** Current status and next steps.
+_  - Database exists_
+  _- login_
+  _- Error messages need to be fixed_
+  _- Form validation: password validation, for sign up there is password validation, form has to be filled to be sent, problem with email validation_
+  _- Tests need to be done_
 - **Local Tournament Mode:** Progress and challenges.
+  _- Starting developing this week_
 - **Game History Database:** Status and plan.
+  _- Starting this week_
 - **Server-side Pong:** Current state and issues.
+  _- Classes and main mechanics have been defined. More unit tests and then we can get on with the logic_
 
 #### 3. Mojtaba’s Microservice Flowchart Presentation
 - Mojtaba will present the microservice flowchart.
@@ -27,10 +35,24 @@
 
 #### 5. Kickoff for Phase 3: Frontend Development and Basic Game Logic
 - **Game Interface:** Overview of tasks and responsibilities.
+  - Frontend team will look at it
 - **Friend Management:** Implementation and features.
+_ - Frontend will create a plan how to handle this in frontend_
+ _- Separate service for friends_
+   _-  Will handle all friend related tasks such as:_
+      _- Friend requests_
+      _- Seeing online friends_
+      _- Private messages (Where do we save these?????)_
+      _- Challenges_
 - **Game History Database:** Planning and architecture.
+ _- Pooria works on this. Otto will provide instructions on what data is needed_
+ _- Frontend team will create a plan on how to handle viewing this in frontend_
 - **Server-side Pong:** Development and testing.
+_ - Develop game logic_
+ _- Integrate with websockets/channels_
+ _- Integrate with renderer_
 - Setting milestones and deadlines for Phase 3.
+ - 
 
 #### 6. Working with Issues and Semantic Branching in GitHub
 - **Introduction to GitHub Issues:**
@@ -43,7 +65,9 @@
 #### 7. Next Steps and Action Items
 - Summarize key takeaways from the meeting.
 - Review action items and assigned responsibilities.
-- Confirm next meeting date and objectives.
+- Confirm next meeting date and objectives
+  - Checkup next week 10.7 around 12-13?
+  - 17.7? after 12 preferably
 
 #### 8. Closing Remarks
 - Thank everyone for their participation.
