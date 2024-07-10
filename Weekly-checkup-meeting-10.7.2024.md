@@ -10,12 +10,19 @@
 #### 2. Progress Check on Key Tasks
 
 **a. User Management**
-   - Current status and updates.
+   - Current status and updates
+      - Most functionality and tests done
    - Next steps and challenges.
+      - Friend management (separate issue / task)
+      - Avatar
+      - Integrating with frontend
+
 
 **b. Game History Database**
    - Current status and updates.
+       - Service and databases/tables are built
    - Next steps and challenges.
+       - Creating views
 
 **c. Tournament Mode**
    - Current status and updates.
@@ -23,21 +30,20 @@
 
 **d. Frontend Tasks**
    - Overview of current tasks and progress.
+       - Nick has been refactoring the code
+       - Prototypes for profile management and friends, and game history
    - Next steps and challenges.
+       - Testing functionality with backend
+       - Bringing game renderer in to the frontend
 
 **e. Game Server**
    - Current status and updates.
+      - Most main functionality for ball physics etc is done and is going through testing now
    - Next steps and challenges.
+      - Socket implementation and routines for sending and receiving data and moving paddles
+      - Soon ready to integrate with renderer
 
-#### 3. Q&A and Open Discussion
-   - Address any questions or concerns from the team.
-   - Open floor for additional feedback or suggestions.
-
-#### 4. Summary and Next Steps
+#### 3. Summary and Next Steps
    - Recap of key points discussed.
-   - Outline immediate next steps and action items.
-   - Confirm date and time for the next check-up meeting.
-
-#### 5. Adjournment
-   - Thank everyone for their participation.
-   - Conclude the meeting.
+        - We are both behind in schedule and in time as we have dropped some modules
+        - Aiming to have something to show for for the next meeting
