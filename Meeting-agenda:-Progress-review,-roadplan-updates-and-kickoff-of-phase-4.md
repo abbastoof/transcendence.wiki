@@ -36,8 +36,8 @@
      - **Next Steps:** _Improve communication with the renderer and refine game mechanics._
 
    **b. User Profile and Management**  
-     - **Signup, Login, and Authentication:** _Implementations are ongoing with some issues to resolve._
-     - **Friends:** _Basic features are being implemented._
+     - **Signup, Login, and Authentication:** _User management is working_
+     - **Friends:** _Friends is ready, need tests_
      - **Integration with Frontend:** _Discuss integration strategies for user management features._
 
    **c. Frontend Progress**  
