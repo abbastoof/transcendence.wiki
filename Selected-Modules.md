@@ -1,17 +1,13 @@
 * Use a Framework as backend. (Major Module, **2 points**)
-  - Started. Depends on how many services we have 50-70% done?
+  - Yes
 * Use a front-end framework or toolkit. (Minor Module, **1 point**)
-  - Using bootstrap, yes
+  - Yes
 * Use a database for the backend. (Minor module, **1 point**)
-  - Has database
+  - Yes
 * Standard user management, authentication, users across Tournaments (Major Module, **2 points**)
-  - 80%, need to test
-* Replacing Basic Pong with Server-Side Pong and Implementing an API (Major Module, **2 points**)
-  - Nope
+  - Backend yes, frontend not. WIP
 * Remote players (Major Module, **2 points**)
-  - Not yet
-* Live chat. (Major Module, **2 points**)
-  - ???
+  - WIP
 * Use of advanced 3D techniques. (Major Module, **2 points**)
   - Started yes
 * Micro Service module (Major **2 points**)
@@ -20,8 +16,8 @@
   - 50%
 * _OPTIONAL:_ GDPR Compliance Options with User Anonymization, Local Data Management, and Account Deletion (Minor Module, **1 point**)
   - started
-* TODO: add Languages (1 point)
+* _OPTIONAL:_ add Languages (1 point)
 
-Total points: **18** (+ possibly the GDPR module which awards 1 more points)
+Total points: **14** (+ possibly the GDPR module which awards 1 more points)
 
 MINIMUM POINTS REQUIRED: **14** (aka 7 major modules)
