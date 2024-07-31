@@ -89,5 +89,8 @@ Notes:
 
 #### **8. Open Floor / Q&A**
 
+Notes:
 
 #### **9. Closing Remarks**
+
+WE CAN DO THIS OKAY
