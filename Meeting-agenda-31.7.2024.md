@@ -1,6 +1,6 @@
 ### **Meeting Agenda**
 
-**Date:** [Date of the meeting]  
+**Date:** 31.7.2024
 **Time:** 15:00  
 **Location:** Big Meeting Room  
 
