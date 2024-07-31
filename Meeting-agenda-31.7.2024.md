@@ -1,17 +1,17 @@
 ### **Meeting Agenda**
 
-**Date:** 31.7.2024
+**Date:** 31.7.2024  
 **Time:** 15:00  
 **Location:** Big Meeting Room  
 
 ---
 
-#### **1. Opening Remarks **
+#### **1. Opening Remarks**
 
 - Welcome and overview of the meeting's purpose
 - Introduction of key topics to be discussed
 
-#### **2. Pull Requests **
+#### **2. Pull Requests**
 
 - Discussion on the importance of pull requests
 - Best practices for submitting and reviewing pull requests
@@ -19,7 +19,7 @@
 
 Notes: 
 
-#### **3. Branch Clean Up **
+#### **3. Branch Clean Up**
 
 - Importance of cleaning up dead branches
 - Process and guidelines for branch management
@@ -27,7 +27,7 @@ Notes:
 
 Notes:
 
-#### **4. Wiki Clean Up and Organization **
+#### **4. Wiki Clean Up and Organization**
 
 - Current state of the wiki
 - Discussion on reorganizing and possibly moving some content to Discord
@@ -35,7 +35,7 @@ Notes:
 
 Notes:
 
-#### **5. Addressing Inactivity **
+#### **5. Addressing Inactivity**
 
 - Acknowledgment of the efforts by active members
 - Expectations for team participation and workload
@@ -46,7 +46,7 @@ Notes:
 
 #### **6. Project Status Updates**
 
-   **a. Selected Modules and Their Progress **  
+   **a. Selected Modules and Their Progress**  
 
    - Update on key modules being developed  
      - [ ] Use a Framework as backend. (Major Module, **2 points**)
@@ -72,7 +72,7 @@ Notes:
 
 Notes:
 
-#### **7. Next Steps: 2-Week Plan **
+#### **7. Next Steps: 2-Week Plan**
 
 - Things we need to do
   - [ ] Local tournament
@@ -91,7 +91,3 @@ Notes:
 
 
 #### **9. Closing Remarks**
-
----
-
-**Note:** Ensure each section is timed appropriately to keep the meeting on track. Encourage participation and be open to feedback and suggestions from all team members.
