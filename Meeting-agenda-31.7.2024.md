@@ -82,13 +82,25 @@ Notes:
 
 - Things we need to do
   - [ ] Local tournament
+      - Antti & Juho working, done by end of this week 
   - [ ] Matchmaking
+      - Websockets, working on logic (backend boys), ville and otto handle frontend
   - [ ] Remote play on server
+      - Jorgo & Eldo start and finish by the end of this week
   - [ ] Integrating remote play finish with game history db
+      - Backend boys after matchmaking and remote play is done
   - [ ] Gameplay polish
+      - Gameplay bois
   - [ ] Game interface (scoreboards and stuff)
-  - [ ] what else?
+      - Otto/Ville/Juho 
+  - [ ] Game History (integration with frontend mostly)
+      - Neuken in de keuken
+
 - Prioritization of tasks to "get shit done" so we can get to testing asap
+  - Matchmaking
+  - Local Tournament
+  - Remote Play
+
 - Assignment of tasks and responsibilities
 
 Notes:
