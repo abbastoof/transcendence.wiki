@@ -18,6 +18,9 @@
 - Q&A or feedback from the team
 
 Notes: 
+create also issues
+resolve conflicts before pull request.
+make sure other people thoroughly check your code for the pull request.
 
 #### **3. Branch Clean Up**
 
@@ -25,7 +28,8 @@ Notes:
 - Process and guidelines for branch management
 - Responsibility and timeline for the cleanup
 
-Notes:
+Notes: 
+go to branches and check which ones are dead and can be deleted from yourself.
 
 #### **4. Wiki Clean Up and Organization**
 
@@ -34,6 +38,8 @@ Notes:
 - Decision-making on next steps
 
 Notes:
+Move meeting and meeting notes to discord.
+create docs folder for readmes
 
 #### **5. Addressing Inactivity**
 
@@ -42,7 +48,7 @@ Notes:
 - Encouragement for those who need help or direction to speak up
 - Consequences for lack of participation or freeloading
 
-Notes:
+Notes: No freeloaders, at leas contrubute something.
 
 #### **6. Project Status Updates**
 
